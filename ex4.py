@@ -1,0 +1,6 @@
+x=input("Entrer le premier nombre : ")
+y=input("Entrer le deuxieme nombre : ")
+print (f"la somme est {int(x)+int(y)}")
+print (f"la soustraction est {int(x)-int(y)}")
+print (f"la multiplication est {int(x)*int(y)}")
+print (f"la division est {int(x)/int(y)}")
